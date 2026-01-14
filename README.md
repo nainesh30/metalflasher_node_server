@@ -19,20 +19,6 @@ Tech Stack
 **Cloud Database:** Firebase
 **Hardware:** BLE Smart ID tags, BLE receivers
 
-Project Structure
-
-├── server.js              # Main server entry point
-├── firebase.js            # Firebase initialization
-├── config.js              # App configuration
-├── mqtt.js                # MQTT communication logic
-├── getCurrentClass.js     # Determines current class/session
-├── timetable.js           # Class timetable data
-├── studentsMap.js         # Student ID mapping
-├── state.js               # Application state management
-├── serviceAccountKey.json # Firebase service key (ignored in git)
-├── package.json
-├── package-lock.json
-└── .gitignore
 
 
 Installation & Setup
@@ -70,5 +56,6 @@ How It Works
 
 
 Developed as part of an **IoT-based Smart Campus solution**.
+
 
 
